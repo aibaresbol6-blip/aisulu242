@@ -1,0 +1,514 @@
+/* --- Жалпы стильдер (Reset) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    overflow-x: hidden; /* Көлденең скролл болмауы үшін */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.section {
+    width: 100%;
+    height: 100vh; /* Экранды толық алу */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* --- Шрифтер --- */
+.script-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: #1A3059; /* Қара-көк */
+    margin-bottom: 20px;
+    font-size: 3rem; /* Үлкен шрифт */
+}
+
+.script-title.center {
+    text-align: center;
+}
+
+/* --- 1. HERO SECTION Стильдері --- */
+.hero {
+    overflow: hidden;
+}
+
+.hero-bg-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.hero-bg-img {
+    width: 95%;
+    height: 100%;
+    object-fit: cover; /* Суретті созбай, сидыру */
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1); /* Жөңіл ақ фон */
+    display: flex;
+    justify-content: space-between;
+    padding: 5vh 5vw; /* Пропорционалды паддинг */
+}
+
+.hero-text-left, .hero-text-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.port-text, .folio-text {
+    font-family: 'Oranienbaum', serif;
+    font-size: 15rem; /* Өте үлкен */
+    color: #1A3059;
+    line-height: 2;
+}
+
+.folio-text {
+    text-align: right;
+    margin-top: -35px; /* Сәл жоғарылату */
+}
+
+.services-list {
+    font-size: 3rem;
+    color: #1A3059;
+    font-weight: bold;
+    margin-top: 5vh;
+}
+
+.designer-name {
+    text-align: right;
+    color: #1A3059;
+    margin-top: 5vh;
+}
+
+.designer-name span {
+    font-size: 1rem;
+    letter-spacing: 5px;
+}
+
+.designer-name p {
+    font-size: 6rem;
+    font-weight: 900;
+    line-height: 0.8;
+}
+
+.insta-hero {
+    position: absolute;
+    bottom: 5vh;
+    left: 5vw;
+    font-size: 1.2rem;
+    color: #1A3059;
+}
+
+.hero-bottom-line {
+    position: absolute;
+    bottom: 3vh;
+    left: 5vw;
+    width: 90vw;
+    height: 3px;
+    background-color: #1A3059;
+}
+
+/* --- 2. ABOUT SECTION Стильдері --- */
+.about {
+    background-color: #ADD8E6; /* Көгілдір фон */
+    overflow: hidden;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.about-content {
+    flex: 1;
+    max-width: 60%;
+    padding-right: 50px;
+}
+
+.about-block {
+    margin-bottom: 40px;
+}
+
+.dark-bubble {
+    background-color: #1A3059; /* Қара-көк фон */
+    color: #fff;
+    padding: 30px;
+    border-radius: 60px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+.bubble-1 {
+    width: 100%;
+}
+
+.bubble-2 {
+    width: 90%;
+}
+
+.dark-bubble ul {
+    list-style-type: none;
+}
+
+.about-image {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: flex-end; /* Қызды төменге тақау */
+    position: relative;
+}
+
+.about-girl-img {
+    height: 95%;
+    width: auto;
+    object-fit: contain;
+    position: relative;
+    z-index: 5;
+}
+
+/* Декор суреттері */
+.decor-butterfly {
+    position: absolute;
+    left: 10px;
+    bottom: 100px;
+    width: 250px;
+    z-index: 1;
+}
+
+.decor-bow {
+    position: absolute;
+    right: 50px;
+    top: 30px;
+    width: 150px;
+    z-index: 1;
+}
+
+/* --- 3. WORKS SECTION Стильдері --- */
+.works {
+    background-color: #ADD8E6; /* Бірдей фон */
+    border-top: 5px dashed rgba(26, 48, 89, 0.3); /* Төбесіндегі үзік сызық */
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    margin-top: 40px;
+}
+
+.grid-item {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Сетканың орналасуын реттеу (image_13.png бойынша) */
+.item-1 { grid-row: span 2; } /* Екі қатар алу */
+.item-4 { grid-row: span 2; }
+.item-2, .item-3 { grid-column: span 1; }
+
+/* --- 4. OTHER WORKS SECTION Стильдері --- */
+.other-works {
+    background-color: #ADD8E6; /* Бірдей фон */
+     border-top: 5px dashed rgba(26, 48, 89, 0.3); /* Төбесіндегі үзік сызық */
+}
+
+
+.other-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 30px;
+    margin-top: 40px;
+}
+
+.other-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.other-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.decor-bow-small {
+    position: absolute;
+    right: 50px;
+    top: 30px;
+    width: 120px;
+    z-index: 1;
+}
+
+/* --- 5. CONTACT SECTION Стильдері --- */
+.contact {
+    background-color: #ADD8E6; /* Бірдей фон */
+    overflow: hidden;
+     border-top: 5px dashed rgba(26, 48, 89, 0.3); /* Төбесіндегі үзік сызық */
+}
+
+
+.contact-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: #1A3059;
+    font-size: 5rem;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact-left {
+    flex: 1;
+    max-width: 50%;
+}
+
+.contact-bubble {
+    background-color: #1A3059;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+.qr-code-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.qr-code-block p {
+    font-size: 1.2rem;
+    color: #1A3059;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.qr-img {
+    width: 150px;
+    height: 150px;
+}
+
+.contact-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.circle-image-container {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.3);
+}
+
+.circle-girl-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Гүл декорлары */
+.decor-flower-top {
+    position: absolute;
+    left: -10px;
+    top: -50px;
+    width: 550px;
+    z-index: 1;
+    transform: rotate(-10deg);
+}
+
+.decor-flower-right {
+    position: absolute;
+    right: -400px;
+    top: 20px;
+    width: 950px;
+    z-index: 1;
+    transform: rotate(30deg);
+}
+
+/* --- Мобильді бейімдеу (Responsive - қосымша) --- */
+@media (max-width: 1024px) {
+    .hero-overlay { padding: 3vh 3vw; }
+    .port-text, .folio-text { font-size: 10rem; }
+    .designer-name p { font-size: 4rem; }
+    .dark-bubble { font-size: 1rem; }
+    .script-title { font-size: 2.5rem; }
+}
+
+@media (max-width: 768px) {
+    .section { height: auto; padding: 50px 0; }
+    .hero { height: 100vh; }
+    .hero-overlay { flex-direction: column; text-align: center; }
+    .port-text, .folio-text { font-size: 6rem; text-align: center; margin: 0; }
+    .folio-text { margin-top: -10px; }
+    .services-list { font-size: 2rem; margin-top: 2vh; }
+    .designer-name { text-align: center; margin-top: 2vh; }
+    .designer-name p { font-size: 3rem; }
+    .insta-hero { position: relative; bottom: 0; left: 0; margin-top: 2vh; }
+    .hero-bottom-line { width: 80vw; }
+
+    .about-container, .contact-layout { flex-direction: column; text-align: center; }
+    .about-content, .contact-left { max-width: 100%; padding: 0; margin-bottom: 30px; }
+    .about-image { justify-content: center; }
+    .about-girl-img { height: 300px; width: auto; }
+    .bubble-2 { width: 100%; }
+    .dark-bubble { border-radius: 20px; }
+    .qr-code-block { align-items: center; }
+
+    .works-grid, .other-grid { grid-template-columns: repeat(2, 1fr); }
+    
+    .contact-title { font-size: 3rem; }
+    .circle-image-container { width: 250px; height: 250px; }
+    .contact-right { justify-content: center; }
+}
+/* --- ДОПОЛНИТЕЛЬНАЯ АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ --- */
+@media (max-width: 480px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    /* HERO */
+    .hero {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .hero-overlay {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 10px;
+    }
+
+    .port-text, .folio-text {
+        font-size: 3.5rem;
+        line-height: 1.2;
+    }
+
+    .services-list {
+        font-size: 1.3rem;
+    }
+
+    .designer-name span {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+
+    .designer-name p {
+        font-size: 2rem;
+    }
+
+    .hero-bottom-line {
+        display: none;
+    }
+
+    /* ABOUT */
+    .script-title {
+        font-size: 1.8rem;
+    }
+
+    .dark-bubble {
+        font-size: 0.9rem;
+        padding: 20px;
+    }
+
+    .about-girl-img {
+        height: 220px;
+    }
+
+    .decor-butterfly,
+    .decor-bow {
+        display: none;
+    }
+
+    /* WORKS */
+    .works-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* OTHER WORKS */
+    .other-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* CONTACT */
+    .contact-title {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .contact-bubble {
+        font-size: 0.95rem;
+        padding: 20px;
+    }
+
+    .qr-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .circle-image-container {
+        width: 180px;
+        height: 180px;
+    }
+
+    .decor-flower-top,
+    .decor-flower-right {
+        display: none;
+    }
+}
